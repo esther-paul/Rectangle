@@ -1,7 +1,7 @@
 # Esther Paul
-# CIS 261
+# CIS261 Rectangle
 # August 21, 2025
-# Rectangle
+
 class Rectangle:
     def __init__(self, height, width):
         self.height=height
